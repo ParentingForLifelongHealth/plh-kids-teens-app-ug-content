@@ -1,4 +1,7 @@
-# PLH Kids & Teens app – Uganda content
+# plh-kids-teens-app-ug-content
+This repo contains data used in the Uganda version of the PLH Kids and Teens app.
 
-Content repo for the `plh_kids_teens_ug` deployment of [open-app-builder](https://github.com/IDEMSInternational/open-app-builder).
-Set up from the Mexico deployment (`plh-kids-teens-app-mx-content`).
+## App Preview
+UAT: [plh-kids-teens-ug-uat](https://plh-kids-teens-ug-uat.web.app/)
+
+Released: [plh-kids-teens-ug](https://plh-kids-teens-ug.web.app/)
